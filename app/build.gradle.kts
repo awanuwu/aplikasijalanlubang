@@ -60,16 +60,8 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
-    implementation(libs.androidx.material.icons.extended)
 
-    // --- IMAGE LOADING ---
-    implementation(libs.coil.compose)
-
-    // --- NAVIGASI ---
     implementation(libs.androidx.navigation.compose)
-
-    // --- LOKASI (GPS) ---
-    implementation(libs.play.services.location)
 
     // --- DEPENDENSI TESTING ---
     testImplementation(libs.junit)

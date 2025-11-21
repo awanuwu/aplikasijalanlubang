@@ -1,5 +1,3 @@
-// File: com.example.aplikasijalanlubang/ProfileScreen.kt
-
 package com.example.aplikasijalanlubang
 
 import androidx.compose.foundation.background
@@ -20,7 +18,6 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.aplikasijalanlubang.ui.theme.JalanLubangTheme
 
-// UPDATE: Menambahkan parameter onLogout
 @Composable
 fun ProfileScreen(onLogout: () -> Unit) {
     // Menggunakan LazyColumn agar konten bisa digulir
@@ -85,7 +82,7 @@ fun ProfileScreen(onLogout: () -> Unit) {
         // --- 3. Tombol Keluar (Item Statis) ---
         item {
             Button(
-                onClick = onLogout, // UPDATE: Memanggil callback onLogout
+                onClick = onLogout,
                 modifier = Modifier.fillMaxWidth(),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = Color(0xFFEF5350),
@@ -120,6 +117,6 @@ fun ProfileInfoRow(label: String, value: String, valueColor: Color) {
 @Composable
 private fun PreviewProfileScreen() {
     JalanLubangTheme {
-        ProfileScreen(onLogout = {}) // Dummy callback untuk preview
+        ProfileScreen(onLogout = {})
     }
 }
